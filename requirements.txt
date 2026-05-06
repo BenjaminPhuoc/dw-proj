@@ -1,0 +1,9 @@
+numpy
+pandas
+yfinance
+hmmlearn
+scikit-learn
+matplotlib
+scipy
+streamlit
+plotly
